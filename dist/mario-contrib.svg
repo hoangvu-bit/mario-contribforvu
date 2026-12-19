@@ -676,7 +676,7 @@
   <rect x="1" y="1" width="878" height="258" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
 
   <!-- Thanh tiêu đề Terminal -->
-  <text x="24" y="26" class="header">&gt; USER: <tspan class="accent">hoangvu-bit</tspan> // REAL CONTRIBUTIONS: <tspan class="accent">87</tspan><tspan class="accent blink">_</tspan></text>
+  <text x="24" y="26" class="header">&gt; USER: <tspan class="accent">hoangvu-bit</tspan> // REAL CONTRIBUTIONS: <tspan class="accent">88</tspan><tspan class="accent blink">_</tspan></text>
   <text x="856" y="26" class="header" text-anchor="end">MARIO RUNNER v2.0</text>
 
   <!-- Lưới Contribution thật 52 tuần -->
