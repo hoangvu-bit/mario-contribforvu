@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" width="680" height="210">
+  <defs>
+    <!-- Viền sáng chuyển sắc -->
+    <linearGradient id="top-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Hào quang nền cho vòng giữa -->
+    <radialGradient id="center-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Shimmer lướt sáng cho thanh XP (LV.3+) -->
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #8b949e; letter-spacing: 1.2px; text-transform: uppercase; }
+    .num { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 32px; font-weight: 800; fill: #f0f6fc; }
+    .num-center { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 38px; font-weight: 800; fill: #ffffff; }
+    .sub { font-family: 'Fira Code', monospace; font-size: 10px; fill: #8b949e; }
+    .badge-txt { font-family: 'Fira Code', monospace; font-size: 10px; font-weight: 700; }
+    .aura { animation: pulse 3.2s ease-in-out infinite; transform-origin: 340px 108px; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.96); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+  </style>
+
+  <!-- Khung nền chính -->
+  <rect x="1" y="1" width="678" height="208" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <!-- Dải sáng phía trên -->
+  <rect x="40" y="1" width="600" height="2.5" rx="1.2" fill="url(#top-beam)"/>
+
+  <!-- Đường chia ngăn tinh tế -->
+  <line x1="226" y1="36" x2="226" y2="174" stroke="#21262d" stroke-width="1"/>
+  <line x1="454" y1="36" x2="454" y2="174" stroke="#21262d" stroke-width="1"/>
+
+  <!-- ================= CỘT 1: TOTAL CONTRIBUTIONS ================= -->
+  <g id="col-total">
+    
+    
+    <!-- Badge cấp độ -->
+    <rect x="73" y="40" width="80" height="20" rx="10" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+    <text x="113" y="53.5" class="badge-txt" fill="#34d399" text-anchor="middle">LV.2 EMERALD</text>
+
+    <!-- Số liệu -->
+    <text x="113" y="106" class="num" text-anchor="middle">89</text>
+    <text x="113" y="128" class="title" text-anchor="middle">Total Commits</text>
+
+    <!-- Thanh XP tiến hóa -->
+    <rect x="51" y="144" width="124" height="6" rx="3" fill="#161b22"/>
+    <rect x="51" y="144" width="32.2" height="6" rx="3" fill="#10b981"/>
+    
+    <text x="113" y="166" class="sub" text-anchor="middle">XP: 89/200</text>
+  </g>
+
+  <!-- ================= CỘT 2: CURRENT STREAK (TÂM ĐIỂM) ================= -->
+  <g id="col-streak">
+    <!-- Hào quang thở nhẹ -->
+    <circle cx="340" cy="108" r="72" fill="url(#center-aura)" class="aura"/>
+    
+    
+
+    <!-- Vòng nền & vòng tiến độ XP -->
+    <circle cx="340" cy="108" r="52" fill="#0d1117" stroke="#161b22" stroke-width="6"/>
+    <circle cx="340" cy="108" r="52" fill="none" stroke="#94a3b8" stroke-width="6"
+            stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="108.9"
+            transform="rotate(-90 340 108)"/>
+
+    <!-- Vòng hạt xoay nhẹ (LV.3+) -->
+    
+
+    <!-- Vương miện LV.5 hoặc Tia sét Neon -->
+    <path d="M342,35 L335,46 L340,46 L338,54 L346,43 L341,43 Z" fill="#64748b"/>
+
+    <!-- Số Streak -->
+    <text x="340" y="116" class="num-center" text-anchor="middle">2</text>
+    <text x="340" y="135" class="badge-txt" fill="#64748b" text-anchor="middle">LV.1 SLATE</text>
+
+    <!-- Nhãn phía dưới -->
+    <text x="340" y="182" class="title" fill="#64748b" text-anchor="middle">Current Streak</text>
+    <text x="340" y="196" class="sub" text-anchor="middle">NEXT: 2/3 DAYS</text>
+  </g>
+
+  <!-- ================= CỘT 3: LONGEST STREAK ================= -->
+  <g id="col-longest">
+    
+    
+    <!-- Badge cấp độ -->
+    <rect x="527" y="40" width="80" height="20" rx="10" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>
+    <text x="567" y="53.5" class="badge-txt" fill="#64748b" text-anchor="middle">LV.1 SLATE</text>
+
+    <!-- Số liệu -->
+    <text x="567" y="106" class="num" text-anchor="middle">2</text>
+    <text x="567" y="128" class="title" text-anchor="middle">Longest Streak</text>
+
+    <!-- Thanh XP tiến hóa -->
+    <rect x="505" y="144" width="124" height="6" rx="3" fill="#161b22"/>
+    <rect x="505" y="144" width="49.6" height="6" rx="3" fill="#94a3b8"/>
+    
+    <text x="567" y="166" class="sub" text-anchor="middle">XP: 2/5</text>
+  </g>
+</svg>
