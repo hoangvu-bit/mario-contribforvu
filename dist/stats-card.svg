@@ -52,14 +52,14 @@
     <text x="113" y="53.5" class="badge-txt" fill="#34d399" text-anchor="middle">LV.2 EMERALD</text>
 
     <!-- Số liệu -->
-    <text x="113" y="106" class="num" text-anchor="middle">95</text>
+    <text x="113" y="106" class="num" text-anchor="middle">97</text>
     <text x="113" y="128" class="title" text-anchor="middle">Total Commits</text>
 
     <!-- Thanh XP tiến hóa -->
     <rect x="51" y="144" width="124" height="6" rx="3" fill="#161b22"/>
-    <rect x="51" y="144" width="37.2" height="6" rx="3" fill="#10b981"/>
+    <rect x="51" y="144" width="38.9" height="6" rx="3" fill="#10b981"/>
     
-    <text x="113" y="166" class="sub" text-anchor="middle">XP: 95/200</text>
+    <text x="113" y="166" class="sub" text-anchor="middle">XP: 97/200</text>
   </g>
 
   <!-- ================= CỘT 2: CURRENT STREAK (TÂM ĐIỂM) ================= -->
