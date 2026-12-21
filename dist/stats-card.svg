@@ -72,7 +72,7 @@
     <!-- Vòng nền & vòng tiến độ XP -->
     <circle cx="340" cy="108" r="52" fill="#0d1117" stroke="#161b22" stroke-width="6"/>
     <circle cx="340" cy="108" r="52" fill="none" stroke="#94a3b8" stroke-width="6"
-            stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="108.9"
+            stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"
             transform="rotate(-90 340 108)"/>
 
     <!-- Vòng hạt xoay nhẹ (LV.3+) -->
@@ -82,12 +82,12 @@
     <path d="M342,35 L335,46 L340,46 L338,54 L346,43 L341,43 Z" fill="#64748b"/>
 
     <!-- Số Streak -->
-    <text x="340" y="116" class="num-center" text-anchor="middle">2</text>
+    <text x="340" y="116" class="num-center" text-anchor="middle">0</text>
     <text x="340" y="135" class="badge-txt" fill="#64748b" text-anchor="middle">LV.1 SLATE</text>
 
     <!-- Nhãn phía dưới -->
     <text x="340" y="182" class="title" fill="#64748b" text-anchor="middle">Current Streak</text>
-    <text x="340" y="196" class="sub" text-anchor="middle">NEXT: 2/3 DAYS</text>
+    <text x="340" y="196" class="sub" text-anchor="middle">NEXT: 0/3 DAYS</text>
   </g>
 
   <!-- ================= CỘT 3: LONGEST STREAK ================= -->
